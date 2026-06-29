@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karala Car Spa | Premium Car Detailing</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:#fff;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(0,0,0,.8);
+backdrop-filter:blur(10px);
+z-index:999;
+}
+
+.logo{
+font-size:28px;
+font-weight:800;
+color:#ff2d2d;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:25px;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1600") center/cover;
+}
+
+.hero h1{
+font-size:65px;
+}
+
+.hero p{
+margin:20px 0;
+font-size:20px;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#ff2d2d;
+color:#fff;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+margin:10px;
+}
+
+.btn2{
+background:transparent;
+border:2px solid #ff2d2d;
+}
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+color:#ff2d2d;
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1c1c1c;
+padding:25px;
+border-radius:15px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #ff2d2d55;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#ff2d2d;
+}
+
+.price{
+font-size:35px;
+font-weight:bold;
+margin:20px 0;
+}
+
+footer{
+background:#000;
+padding:30px;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+color:#fff;
+box-shadow:0 0 15px rgba(0,0,0,.4);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🚗 Karala Car Spa</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Premium Car Detailing</h1>
+
+<p>Professional Car Wash • Ceramic Coating • Interior Detailing</p>
+
+<a href="#contact" class="btn">Book Now</a>
+
+<a href="tel:9310172718" class="btn btn2">Call Now</a>
+
+</div>
+
+</section>
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="title">About Us</h2>
+
+<p style="text-align:center;max-width:900px;margin:auto;line-height:1.8;color:#ccc;">
+Karala Car Spa is your trusted destination for premium car detailing.
+We use high-quality products and professional equipment to make every
+vehicle look showroom fresh. Customer satisfaction is our first priority.
+</p>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2 class="title">Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🚿 Premium Car Wash</h3>
+<p>Foam wash, tire cleaning and complete exterior wash.</p>
+</div>
+
+<div class="card">
+<h3>✨ Interior Detailing</h3>
+<p>Deep vacuum cleaning, dashboard polish and seat cleaning.</p>
+</div>
+
+<div class="card">
+<h3>🛡 Ceramic Coating</h3>
+<p>Long-lasting shine and paint protection.</p>
+</div>
+
+<div class="card">
+<h3>💎 Paint Correction</h3>
+<p>Scratch removal and paint restoration.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRICING -->
+
+<section id="pricing">
+
+<h2 class="title">Pricing</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Basic Wash</h3>
+<div class="price">₹499</div>
+<p>✔ Exterior Wash</p>
+<p>✔ Tyre Cleaning</p>
+<p>✔ Glass Cleaning</p>
+</div>
+
+<div class="card">
+<h3>Premium Detail</h3>
+<div class="price">₹1499</div>
+<p>✔ Interior Cleaning</p>
+<p>✔ Wax Polish</p>
+<p>✔ Premium Wash</p>
+</div>
+
+<div class="card">
+<h3>Luxury Package</h3>
+<div class="price">₹4999</div>
+<p>✔ Ceramic Coating</p>
+<p>✔ Paint Protection</p>
+<p>✔ Complete Detailing</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="title">Book Appointment</h2>
+
+<form style="max-width:500px;margin:auto;">
+
+<input type="text" placeholder="Your Name" required style="width:100%;padding:15px;margin:10px 0;border:none;border-radius:8px;">
+
+<input type="tel" placeholder="Phone Number" required style="width:100%;padding:15px;margin:10px 0;border:none;border-radius:8px;">
+
+<textarea placeholder="Your Message" style="width:100%;height:120px;padding:15px;margin:10px 0;border:none;border-radius:8px;"></textarea>
+
+<button style="width:100%;padding:15px;background:#ff2d2d;color:#fff;border:none;border-radius:8px;font-size:18px;">
+Book Now
+</button>
+
+</form>
+
+</section>
+
+
+<footer>
+
+<h2>🚗 Karala Car Spa</h2>
+
+<p>📍 Karala, Delhi</p>
+
+<p>📞 9310172718</p>
+
+<p>💬 WhatsApp: 9310172718</p>
+
+<p style="margin-top:15px;">© 2026 Karala Car Spa. All Rights Reserved.</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919310172718">💬</a>
+
+</body>
+</html>
